@@ -2,7 +2,8 @@
 
 Το **KOLONEIS** είναι ένα γρήγορο, εθιστικό arcade παιχνίδι ανακλαστικών αναπτυγμένο με το **Flutter framework**. Διαθέτει έντονη αισθητική Neon, ομαλά animations και ένα σύστημα βαθμολογίας που προκαλεί τον παίκτη να ξεπεράσει τα όριά του.
 
-![Παίξτε εδω!](https://lambrosmp.github.io/Party-Game-KOLONEIS/)
+[Παίξτε εδω!
+(https://lambrosmp.github.io/Party-Game-KOLONEIS/)
 
 ## 🎮 Πώς παίζεται
 Ο στόχος είναι απλός αλλά απαιτητικός:
