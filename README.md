@@ -1,16 +1,28 @@
-# party_game
+# 🕹️ KOLONEIS - Mobile Arcade Game
 
-A new Flutter project.
+Το **KOLONEIS** είναι ένα γρήγορο, εθιστικό arcade παιχνίδι ανακλαστικών αναπτυγμένο με το **Flutter framework**. Διαθέτει έντονη αισθητική Neon, ομαλά animations και ένα σύστημα βαθμολογίας που προκαλεί τον παίκτη να ξεπεράσει τα όριά του.
 
-## Getting Started
+![Game Preview](https://via.placeholder.com/400x700/020510/9D4EDD?text=KOLONEIS+Gameplay+Preview)
 
-This project is a starting point for a Flutter application.
+## 🎮 Πώς παίζεται
+Ο στόχος είναι απλός αλλά απαιτητικός:
+* **Αποφυγή Εμποδίων:** Πλοηγηθείτε ανάμεσα στις "κολώνες" που εμφανίζονται στην οθόνη.
+* **Speed Scaling:** Όσο περισσότερο επιβιώνετε, τόσο αυξάνεται η ταχύτητα και η δυσκολία.
+* **High Score:** Καταρρίψτε το προσωπικό σας ρεκόρ σε κάθε session.
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Τεχνικά Χαρακτηριστικά (Features)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* **Custom Game Engine logic:** Υλοποίηση της λογικής του παιχνιδιού και των collisions χρησιμοποιώντας μόνο τα core widgets και timers του Flutter.
+* **Neon Aesthetic:** Χρήση προχωρημένων `BoxShadow` και `Gradient` εφέ για τη δημιουργία Glow αίσθησης.
+* **Haptic Feedback:** Ενσωμάτωση δόνησης (vibration) για μια πιο "ζωντανή" εμπειρία κατά τις συγκρούσεις.
+* **Custom Animations:** Χρήση `AnimatedContainer` και `CurvedAnimation` για ομαλές μεταβάσεις στο UI.
+* **State Management:** Αποτελεσματική διαχείριση της κατάστασης του παιχνιδιού (Start, Playing, Game Over).
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Τεχνολογίες (Tech Stack)
+
+* **Dart & Flutter:** Το σύνολο του κώδικα είναι γραμμένο σε Dart.
+* **Material 3:** Σύγχρονος σχεδιασμός UI στο μενού και στις ρυθμίσεις.
+* **Custom Painters:** (Αν χρησιμοποιούνται) Για το rendering των εμποδίων και του παίκτη.
+
+
+
